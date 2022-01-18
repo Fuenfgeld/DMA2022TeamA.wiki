@@ -18,9 +18,8 @@
 ### ETL-Prozess
 ### Datenbereinigung
 
-#Ergebnisse
-
-#Diskussion
-
-#Schlussfolgerung
 # Ergebnisse
+
+ #Diskussion
+
+# Schlussfolgerung
