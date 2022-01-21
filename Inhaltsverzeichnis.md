@@ -5,7 +5,7 @@ Mögliche Auswirkungen auf die Lebensqualität und -erwartung durch die weitreic
 
 Es soll im folgenden u.a. untersucht werden, welche gesundheitsökonomischen Folgen die COVID-19 Pandemie hat. Dazu wird der Einfluss der Pandemie auf die Anzahl elektiv durchgeführter Eingriffe und die Liegedauer von Patienten mit anderen Diagnosen außer COVID-19 untersucht. 
 
-Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall bei erkrankten Patienten dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist. 
+Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist. 
 
 
 # Material und Methoden
