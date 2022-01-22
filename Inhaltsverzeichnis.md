@@ -12,8 +12,26 @@ Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Verä
 
 # Material und Methoden
 
-## Systemumgebung
+## Ursprung der Daten
+Bei den in diesem Projekt verwendeten Daten handelt es sich um durch den "Synthea Patient Generator" synthetisch hergestellte Patientendaten im CSV-Format.
+
+Die Quelldaten wurden in einem geteilten Google-Drive Ordner gespeichert auf den nur die Autoren Zugriff haben.
+
+ 	Column Name 	Data Type 	Required? 	Description
+	Start
+("Date", prior to v3.0.0 ) 	iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') 	true 	The date and time the procedure was performed.
+	Stop 	iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') 	false 	The date and time the procedure was completed, if applicable.
+:old_key: 	Patient 	UUID 	true 	Foreign key to the Patient.
+:old_key: 	Encounter 	UUID 	true 	Foreign key to the Encounter where the procedure was performed.
+	Code 	String 	true 	Procedure code from SNOMED-CT
+	Description 	String 	true 	Description of the procedure.
+	Base_Cost 	Numeric 	true 	The line item cost of the procedure.
+	ReasonCode 	String 	false 	Diagnosis code from SNOMED-CT specifying why this procedure was performed.
+	ReasonDescription 	String 	false 	Description of the reason code.
+
 ### Datenbank
+
+
 #### Ursprung der Daten
 #### Datenbankimplementierung
 #### Entity-Relationship-Modell
