@@ -7,13 +7,7 @@ Es soll im folgenden u.a. untersucht werden, welche gesundheitsökonomischen Fol
 
 Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist.
 
-Fragestellung:
 
-1) Hat die Corona-Pandemie einen Einfluss auf die Anzahl an durchgeführten Prozeduren an Kliniken (hier könnte für den Beginn der Pandemie z. B. Oktober 2020 gewählt werden)?
-
-2) Wie wirkt sich die Corona-Pandemie auf die durchschnittlichen Patient-Kontakte aus?
-
-3) Lässt sich eine Covid-Infektion an Hand von Laborparametern vorhersagen?
 
 
 # Material und Methoden
