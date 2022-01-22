@@ -1,1 +1,1 @@
-Welcome to the DMA2022TeamA wiki!
+Willkommen im Wiki der Gruppe A aus dem Kurs Datenmanagement & Archivierung im Umfeld der Forschung.
