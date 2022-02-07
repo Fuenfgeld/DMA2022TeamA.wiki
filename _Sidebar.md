@@ -1,4 +1,4 @@
-# Datenmanagementplan
+# [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Datenmanagementplan)
 # [Methoden](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Methoden)
 # [Ergebnisse](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Ergebnisse)
 # [Diskussion](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Diskussion)
