@@ -1,5 +1,5 @@
 # [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Datenmanagementplan)
-# [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Datenschutzfolgeabschätzung)
+# [DSFA](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Datenschutzfolgeabschätzung)
 # [Methoden](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Methoden)
 # [Ergebnisse](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Ergebnisse)
 # [Diskussion](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Diskussion)
