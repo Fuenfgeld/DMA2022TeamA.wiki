@@ -1,5 +1,5 @@
 # Datenmanagementplan
 # [Methoden](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Methoden)
-# Ergebnisse
+# [Ergebnisse](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Ergebnisse)
 # Diskussion
 # Schlussfolgerung
