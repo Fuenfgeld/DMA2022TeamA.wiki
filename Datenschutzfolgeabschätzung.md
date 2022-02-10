@@ -92,107 +92,30 @@ Darunter ☐ Minderjährige  ☒ Personen mit eingeschränkter Fähigkeit zur Wi
  |**Betreuende**||||
 | identifzierende Daten| vom Betreuer selbst| [Art. 6 Absatz 1 lit, f) DSGVO](https://dsgvo-gesetz.de/art-6-dsgvo/) (Einwilligung der rechtl. Betreuer für ihre Klienten)|Papierform|
  
+***
 
-
-
-
-
-Kategorien von Daten
-Quelle
-Rechtsgrundlage[3]
-Übertragungsweg/Ablage
-Patient*innen und Proband*innen
-Darunter ? Minderjährige
-? Personen mit eingeschränkter Fähigkeit zur Willensbildung
- ? identifzierende Daten (Name, Vorname, Geburtsdatum, Anschrift, Kontaktdaten, Name)
-? vom Patient*in selbst (Untersuchung, Befragung)
-? informierte Einwilligung (prospektiv)
- 
-? Papierform
-? unverschlüsselt
-? Re-Identifzierungsliste
-?  Pseudonym
-? per Software, eCRF
- 
-? elektronisch externer Datenträger/Datenbank
-?  Re-Identifizierungsliste
-? händische Generierung
- 
- 
-? Papierform
- 
-? Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung
-? Patient*in, Patient*innenakte
-? vom Patient*in selbst (Untersuchung, Befragung)
-? Labor (Studienlabore)
- 
-?  informierte Einwilligung
- 
- 
-?  Papierform
-?  Ablage pseudonymisiert
- 
-? Biomaterialproben
-? Gewebe
-? Blut
-? Ausscheidungen
-? vom Patient*in selbst
- 
-?  informierte Einwilligung
- 
- 
-? genetische Daten
-? vom Patient*in selbst
-*Bitte geben Sie an, von welcher Stelle Biobank Sie die Proben erheben 
-?  informierte Einwilligung
- 
- 
-Angehörige
-? identifizierende Daten
-? vom Angehörigen selbst
- 
-? Art. 6 Absatz 1 lit, f) DSGVO (Einwilligung der Eltern für ihre Kinder)
-? Papierform
- 
-Betreuende
-? identifzierende Daten
- 
-?  sonstige: vom Betreuer selbst
- 
-? Art. 6 Absatz 1 lit, f) DSGVO (Einwilligung der rechtl. Betreuer für ihre Klinenten)
-? Papierform
- 
- 
-5.    Einholung der Einwilligung:
+## Einholung der Einwilligung:
 Beschreibung des Zeitpunktes: Vor Übertragung der Forschungsdaten in die Forschungdatenbank werden die Probanden über die Studie aufgeklärt. Bei Interesse und ausreichend Bedenkzeit wird die Einwilligung unterschrieben. Die Einwilligung erfolgt freiwillig. Bei Ablehnung entstehen keine Nachteile für die weitere Behandlung.
 
  Angaben zur Form:
-? schriftlich
-?elektronisch
-? mündlich (näher auszuführen)
+- ☒ schriftlich
+- ☐elektronisch
+- ☐ mündlich (näher auszuführen)
 
-6.    Empfänger der Kategorien personenbezogener Daten
+***
 
-Kategorien von Daten
-Interne Empfänger/ externe Empfänger/Drittland OHNE angemessenes Datenschutzniveau
-Rechtsgrundlage
-Übertragungsweg/Ablage
-?  Patient*innen und Proband*innen
+## Empfänger der Kategorien personenbezogener Daten
+
+|Kategorien von Daten|Interne Empfänger/ externe Empfänger/Drittland OHNE angemessenes Datenschutzniveau|Rechtsgrundlage|Übertragungsweg/Ablage|
+|---|---|---|---|
+|Patient*innen und Proband*innen|||| 	 
+|Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung| -wissenschaftliche Journale (Publikation durch den Sponsor). Anonym, aggregiert.          -Sponsor: Hochschule Mannheim|informierte Einwilligung            Vertrag nach Art. 26 DSGVO	|-elektronisch verschlüsselt (eCRF)   -Pseudonym   -anonym/aggregiert bei Veröffentlichung |
+
+
+
+
  
- 
- 
- 
-? Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung
- 
-?  wissenschaftliche Journale (Publikation durch den Sponsor). Anonym, aggregiert
-?  Sponsor: Hochsule Mannheim
-? informierte Einwilligung
-? Vertrag nach Art. 26 DSGVO
-? elektronisch verschlüsselt (eCRF)
-? pseudonym
-? anonym/aggregiert bei Veröffentlichung 
-6.1 Ergänzung bei Verarbeitung über medizintechnische Geräte
-entfällt
+
  
 7.    Ort und Dauer der Aufbewahrung der Kategorien von Daten und Biomaterialproben vor Löschung, Vernichtung bzw. Anonymisierung nach Rechtsgrundlage und Verantwortlichkeit
 Kategorien von Daten
