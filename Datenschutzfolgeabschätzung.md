@@ -82,7 +82,7 @@ Darunter ☐ Minderjährige  ☒ Personen mit eingeschränkter Fähigkeit zur Wi
 | *Kategorien von Daten* |Quelle|Rechtsgrundlage|Übertragungsweg/Ablage|
 |---|---|---|---|
 | identifzierende Daten (Name, Vorname, Geburtsdatum, Anschrift, Kontaktdaten, Name)|vom Patient*in selbst (Untersuchung, Befragung)|informierte Einwilligung (prospektiv)|Papierform, unverschlüsselt, Re-Identifzierungsliste |
-|Pseudonym|per Software, eCRF|| elektronisch externer Datenträger/Datenbank|
+|Pseudonym (=PatientID)|per Software, eCRF|| elektronisch externer Datenträger/Datenbank|
 |Re-Identifizierungsliste |händische Generierung|| Papierform|
 |Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung|Patient*in, Patient*innenakte, vom Patient*in selbst (Untersuchung, Befragung), Labor (Studienlabore)|informierte Einwilligung|Papierform, Ablage pseudonymisiert|
 |☐ Biomaterialproben ☐ Gewebe ☒ Blut ☐ Ausscheidungen	|vom Patient*in selbst|  informierte Einwilligung|
@@ -92,6 +92,8 @@ Darunter ☐ Minderjährige  ☒ Personen mit eingeschränkter Fähigkeit zur Wi
  |**Betreuende**||||
 | identifzierende Daten| vom Betreuer selbst| [Art. 6 Absatz 1 lit, f) DSGVO](https://dsgvo-gesetz.de/art-6-dsgvo/) (Einwilligung der rechtl. Betreuer für ihre Klienten)|Papierform|
  
+Ein Überblick über die erhobenen Daten kann im [Wiki unter Ursprung der Daten](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Methoden#ursprung-der-daten) eingesehen werden.
+
 ***
 
 ## Einholung der Einwilligung:
@@ -109,114 +111,56 @@ Beschreibung des Zeitpunktes: Vor Übertragung der Forschungsdaten in die Forsch
 |Kategorien von Daten|Interne Empfänger/ externe Empfänger/Drittland OHNE angemessenes Datenschutzniveau|Rechtsgrundlage|Übertragungsweg/Ablage|
 |---|---|---|---|
 |Patient*innen und Proband*innen|||| 	 
-|Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung| -wissenschaftliche Journale (Publikation durch den Sponsor). Anonym, aggregiert.          -Sponsor: Hochschule Mannheim|informierte Einwilligung            Vertrag nach Art. 26 DSGVO	|-elektronisch verschlüsselt (eCRF)   -Pseudonym   -anonym/aggregiert bei Veröffentlichung |
+|Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung| -wissenschaftliche Journale (Publikation durch den Sponsor). Anonym, aggregiert.          -Sponsor: Hochschule Mannheim|informierte Einwilligung         Vertrag nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/) |-elektronisch verschlüsselt (eCRF)   -Pseudonym   -anonym/aggregiert bei Veröffentlichung |
 
 *** 
 
 ##   Ort und Dauer der Aufbewahrung der Kategorien von Daten und Biomaterialproben vor Löschung, Vernichtung bzw. Anonymisierung nach Rechtsgrundlage und Verantwortlichkeit
-Kategorien von Daten
-Ort der Aufbewahrung bis zur Beendigung der Studie
-Ort der Aufbewahrung nach Beendigung der Studie Aufbewahrungsfrist
-Rechtsgrundlage/Verantwortlichkeit
-? Patient*innen und Proband*innen
+| *Kategorien von Daten* |Ort der Aufbewahrung bis zur Beendigung der Studie|Ort der Aufbewahrung nach Beendigung der Studie Aufbewahrungsfrist|Rechtsgrundlage/Verantwortlichkeit|
+|---|---|---|---|
+|**Patient*innen und Proband*innen**||||
+|identifizierende Daten| Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert|-zentrales Archiv:  Papierform, - 10 Jahre Satzung zur Sicherung der GWP|-Satzung zur Sicherung guter wissenschaftlicher Praxis -informierte Einwilligung (prospektiv) -Vertrag über die gemeinsame Verarbeitung nach  [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|Re-Identifizierungsliste| Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)|-zentrales Archiv Papierform -10 Jahre Satzung zur Sicherung der GWP|-Satzung zur Sicherung guter wissenschaftlicher Praxis -informierte Einwilligung (prospektiv) -Vertrag über die gemeinsame Verarbeitung nach  [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung|Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)|-zentrales Archiv Papierform -10 Jahre Satzung zur Sicherung der GWP|-Satzung zur Sicherung guter wissenschaftlicher Praxis -informierte Einwilligung (prospektiv) -Vertrag über die gemeinsame Verarbeitung nach  [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|genetische Daten (Laboranalysen)|Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)|-zentrales Archiv Papierform -10 Jahre Satzung zur Sicherung der GWP|-Satzung zur Sicherung guter wissenschaftlicher Praxis -informierte Einwilligung (prospektiv) -Vertrag über die gemeinsame Verarbeitung nach  [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|**Angehörige**||||
+|identifizierende Daten|Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)|-zentrales Archiv: Papierform - 10 Jahre Satzung zur Sicherung der GWP |informierte Einwilligung (prospektiv)
+|**Betreuende**||||
+|identifizierende Daten|Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)|- zentrales Archiv: Papierform - 10 Jahre Satzung zur Sicherung der GWP|- Betreuervollmacht - informierte Einwilligung (prospektiv)
  
-? identifizierende Daten
-? Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert
-?zentrales Archiv Papierform
-? 10 Jahre Satzung zur Sicherung der GWP
-?Satzung zur Sicherung guter wissenschaftlicher Praxis
-?informierte Einwilligung (prospektiv)
-?Vertrag über die gemeinsame Verarbeitung nach Art. 26 DSGVO
-? Re-Identifizierungsliste
-? Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)
- 
-?zentrales Archiv Papierform
-? 10 Jahre Satzung zur Sicherung der GWP
-?Satzung zur Sicherung guter wissenschaftlicher Praxis
-?informierte Einwilligung (prospektiv)
-?Vertrag über die gemeinsame Verarbeitung nach Art. 26 DSGVO
-? Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung
-? Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)
- 
-?zentrales Archiv Papierform
-? 10 Jahre Satzung zur Sicherung der GWP
-?Satzung zur Sicherung guter wissenschaftlicher Praxis
-?informierte Einwilligung (prospektiv)
-?Vertrag über die gemeinsame Verarbeitung nach Art. 26 DSGVO Verarbeitung nach Art. 26 DSGVO
-? genetische Daten (Laboranalysen)
-? Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)
- 
-?zentrales Archiv Papierform
-? 10 Jahre Satzung zur Sicherung der GWP
-?Satzung zur Sicherung guter wissenschaftlicher Praxis
-?informierte Einwilligung (prospektiv)
-?Vertrag über die gemeinsame Verarbeitung nach Art. 26 DSGVO
-? Angehörige
-? identifizierende Daten
-? Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)
- 
-?zentrales Archiv Papierform
-? 10 Jahre Satzung zur Sicherung der GWP
-?informierte Einwilligung (prospektiv)
- 
-? Betreuende
-? berufliche identifizierende Daten
-? private identifizierende Daten
-? Prüfzentrum (zutrittsbeschränkt, zugriffsgesichert)
- 
-?zentrales Archiv Papierform
-? 10 Jahre Satzung zur Sicherung der GWP
-? Betreuervollmacht
-?informierte Einwilligung (prospektiv)
- 
+***
 
-8.    Verwendete Betriebsmittel
-Bezeichnung Betriebsmittel, Anbieter und Funktion
-Verarbeitete Datenkategorien
-Zugriffe auf Daten zu Wartung und Administrationszwecken
-Rechtsgrundlagen
-?eCRP (elektronische Datenbank)
-?Gesundheitsdaten pseudonym
-?externer Anbieter, Daten liegen auf externen Servern Servern
-? Vertrag mit gemeinsamen Verantwortlichen nach §26 DSGVO
+## Verwendete Betriebsmittel
+|Bezeichnung Betriebsmittel, Anbieter und Funktion|Verarbeitete Datenkategorien|
+Zugriffe auf Daten zu Wartung und Administrationszwecken|Rechtsgrundlagen|
+|eCRF (elektronische Datenbank)|Gesundheitsdaten pseudonym|externer Anbieter, Daten liegen auf externen Servern Servern|Vertrag mit gemeinsamen Verantwortlichen nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
   
-9.    Übersicht über die Verträge zur Datenverarbeitung gemäß Art. 26 DSGVO oder Art. 28 DSGVO
- 9.1 Auftragsverarbeitung nach Art. 28 DSGVO
- 
-Ja
-Nein
-Sind Auftragsverarbeiter vorhanden?
-?
-?
- 
-9.2 Gemeinsam Verantwortliche nach Art. 26 DSGVO
- 
-Ja
-Nein
-Sind gemeinsam Verantwortliche vorhanden?
-?
-?
- 
-Nr.
-Gemeinsam Verantwortliche
-Rechtsgrundlage
- 
-Innerhalb DSGVO oder angemessens DSN
-Sitz in Dtl
+## Übersicht über die Verträge zur Datenverarbeitung gemäß [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/) oder [Art. 28. DSGVO](https://dsgvo-gesetz.de/art-28-dsgvo/)
+### Auftragsverarbeitung nach [Art. 28. DSGVO](https://dsgvo-gesetz.de/art-28-dsgvo/)
+
+||||
+|---|---|---|
+||Ja|Nein|
+|Sind Auftragsverarbeiter vorhanden?|☐|☒
+
+### Gemeinsam Verantwortliche nach Art. 26 DSGVO
+
+||||
+|---|---|---|
+||Ja|Nein|
+|Sind gemeinsam Verantwortliche vorhanden?|☐|☒
 
 
+ 
+Gemeinsam Verantwortliche| Rechtsgrundlage| Innerhalb DSGVO oder angemessens DSN|Sitz in Dtl.|
+|---|---|---|---|
+|||ja|ja|
+|Prüfzentrumsvertrag mit Sponsor|Vereinbarung über eine gemeinsame Datenverarbeitung §26 DSGVO|☒|☒|
 
-Ja
-Nein
-Ja
-1
-Prüfzentrumsvertrag mit Sponsor
-Vereinbarung über eine gemeinsame Datenverarbeitung §26 DSGVO
-?
-?
-?
-  
-***  Darstellung Rechte und Rollenkonzept
+
+***
+
+###  Darstellung Rechte und Rollenkonzept
 Der eCRF wird bei Studieninitiierung durch die Studienleitung zugewiesen und durch den Sponsor werden die entsprechenden Zugänge bereit gestellt.
 Zu den Studienunterlagen und Dokumente vergibt die Studienleitung entsprechende Berechtigungen oder Schlüsselfreigaben.
 
@@ -239,7 +183,6 @@ Folgende Betroffenenrechte sind Teil der Patienteninformation und Einwilligung:
 
 ## Schwellwertanalyse
 Es wird eine Schwellwertanalyse durchgeführt.
-*
 
  
 
