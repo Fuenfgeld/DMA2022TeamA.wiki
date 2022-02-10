@@ -1,18 +1,21 @@
-* Datenschutzfolgenabschätzung für klinische Forschung
+# Datenschutzfolgenabschätzung für klinische Forschung
  
-Die vollständige Datenschutzfolgeabschätzung ist im Wordformat [[https://github.com/Fuenfgeld/DMA2022TeamA/commit/e310df6c1bee7484b56258d2a25dee014c0a7209][hier]] zu finden.
+Die vollständige Datenschutzfolgeabschätzung ist im Wordformat [hier](https://github.com/Fuenfgeld/DMA2022TeamA/commit/e310df6c1bee7484b56258d2a25dee014c0a7209) zu finden.
 
 |Name der Studie:|CovPac- Covid-19 Impact on our healthcare|
+|---|---|
 |Verantwortliche/r:|Maximilian Fünfgeld Hochschule Mannheim|
   
-
-** Einführung
-Im Kontext eines gesundheitlichen Fortschritts kommt der medizinischen und klinischen Forschung eine große Bedeutung zu. Aus diesem Grund sind sowohl die Rechte und Freiheiten der betroffenen Personen als auch die Verarbeitung ihrer personenbezogenen Daten in besonderem Maße zu schützen, insbesondere wenn es sich bei der Datenverarbeitung um Daten einer besonderen Kategorie personenbezogener Daten im Sinne von [[https://dsgvo-gesetz.de/art-9-dsgvo/][Art. 9 Absatz 1 DSGVO]] handelt.
+##  Einführung
+Im Kontext eines gesundheitlichen Fortschritts kommt der medizinischen und klinischen Forschung eine große Bedeutung zu. Aus diesem Grund sind sowohl die Rechte und Freiheiten der betroffenen Personen als auch die Verarbeitung ihrer personenbezogenen Daten in besonderem Maße zu schützen, insbesondere wenn es sich bei der Datenverarbeitung um Daten einer besonderen Kategorie personenbezogener Daten im Sinne von [Art. 9 Absatz 1 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/) handelt.
 
 Das vorliegende Datenschutzkonzept beschreibt, wie Daten verarbeitet werden, auf welcher Rechtsgrundlage die Verarbeitung erfolgt und welche Maßnahmen (technisch und organisatorisch) zum Schutz solch sensibler personenbezogener Gesundheitsdaten getroffen werden 
 
-** Titel und Beschreibung des Forschungsvorhabens
+***
+
+## Titel und Beschreibung des Forschungsvorhabens
 |Titel des Forschungsvorhabens| CovPac- Covid-19 Impact on our healthcare|
+|---|---|
 
 
 Die Studie untersucht, welche gesundheitsökonomischen Folgen die COVID-19 Pandemie hat. Dazu wird der Einfluss der Pandemie auf die Anzahl elektiv durchgeführter Eingriffe und die Liegedauer von Patienten mit anderen Diagnosen außer COVID-19 untersucht.
@@ -22,21 +25,23 @@ Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Verä
 Es ca. 5000 Covid-positive Patienten an der Klinik XY in Behandlung. Es wird statistisch davon ausgegangen, dass circa 2500 in diese Studie eingeschlossen werden. Als Kontrollgruppe sollen Daten von Patienten dienen, die  im gleichen Zeitraum in der Klinik XY behandelt wurden, bei denen kein Covid-Nachweis erfolgte.
 
 Die Hochschule Mannheim nimmt als Prüfzentrum an der Studie teil und ist ebenfalls der Sponsor. Es handelt sich um eine retrospektive Studie aus bestehenden Daten die nach DSGVO behandelt werden. Die Daten werden pseudonymisiert verwendet. Im Prüfzentrum werden die Studiendokumente nach 10 Jahren nach Studienende oder Abbruch vernichtet.
+
+*** 
+
+## Organisatorische Struktur
  
-** Organisatorische Struktur
- 
-| *Ethik* |Ja|Nein|
+| **Ethik** |Ja|Nein|
+|---|---|---|
 |Ist eine Antragsnummer bei der Ethikkommission vorhanden?|☒|☐|
 |Antragsnummer: |abcde||
-#+BEGIN_QUOTE
 
-#+END_QUOTE
 
-| *Funktion der Hochschule Mannheim* |	Ja	|Nein|
+| **Funktion der Hochschule Mannheim** |	Ja	|Nein|
+|---|---|---|
 |Sponsor=Hauptverantwortlich für die gesamte Datenverarbeitung (Aufbewahrung aller Daten)|	☒	|☐|
 |Prüfzentrum = Verantwortlichkeit nur für die Erhebung und Weiterleitung der Daten sowie die Wahrung der Betroffenenrechte|	☒	|☐|
 
-*** Studienform
+### Studienform
 
 
 - ☐    Retrospektives Forschungsprojekt, in dem Daten von Patient*innen aus der eigenen Behandlung verarbeitet werden
@@ -52,44 +57,40 @@ Die Hochschule Mannheim nimmt als Prüfzentrum an der Studie teil und ist ebenfa
 - ☐        	Erheben und Aufbewahren von personenbezogenen Biomaterialproben in einer Bio-Bank oder an einer anderen Stelle zu Zwecken zu Zwecken zukünftiger Forschung (Angeben auf welchem Gebiet
 - ☐        	besondere Versorgung von Versicherten im Rahmen einer Behandlung handelt, zu der die Krankenkassen Verträge mit Leistungserbringern schließen und die Teilnehmer freiwillig einwilligen (§140a SGB V) 
 
-*** Verantwortliche
- 
+### Verantwortliche
+ |||
+|---|---|
 |Anrede:|Herr|
 |Name:|Fünfgeld|
 |Vorname:|Maximilian|
 |Klinik/Institut:|Hochschule Mannheim|
 
-#+BEGIN_QUOTE
-
-#+END_QUOTE
-
+|||
+|---|---|
 |Nennen Sie den geplanten Starttermin der klinischen Studie (TT.MM.YYYY):	|03.01.2022	
 |Nennen Sie die geplante Dauer /aktive Durchführung der Datenverarbeitung ohne die anschließende Aufbewahrungsfrist nach Beendigung der Datenauswertung (in Monaten): |Ca. 2 Monate|
 |Geplante Anzahl an Studienteilnehmenden |Ca. 3500	|
 
- 
-** Darstellung der Kategorien von Betroffenen in Bezug auf die Verarbeitung der jeweiligen personenbezogenen Daten
+*** 
+
+## Darstellung der Kategorien von Betroffenen in Bezug auf die Verarbeitung der jeweiligen personenbezogenen Daten
 
 
- *Patient*innen und Proband*innen*
+ **Patient*innen und Proband*innen**
 Darunter ☐ Minderjährige  ☒ Personen mit eingeschränkter Fähigkeit zur Willensbildung
 
 | *Kategorien von Daten* |Quelle|Rechtsgrundlage|Übertragungsweg/Ablage|
+|---|---|---|---|
 | identifzierende Daten (Name, Vorname, Geburtsdatum, Anschrift, Kontaktdaten, Name)|vom Patient*in selbst (Untersuchung, Befragung)|informierte Einwilligung (prospektiv)|Papierform, unverschlüsselt, Re-Identifzierungsliste |
 |Pseudonym|per Software, eCRF|| elektronisch externer Datenträger/Datenbank|
 |Re-Identifizierungsliste |händische Generierung|| Papierform|
 |Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung|Patient*in, Patient*innenakte, vom Patient*in selbst (Untersuchung, Befragung), Labor (Studienlabore)|informierte Einwilligung|Papierform, Ablage pseudonymisiert|
 |☐ Biomaterialproben ☐ Gewebe ☒ Blut ☐ Ausscheidungen	|vom Patient*in selbst|  informierte Einwilligung|
 |genetische Daten|vom Patient*in selbst|informierte Einwilligung||
- 	 
-Angehörige
-☒ identifizierende Daten	☒ vom Angehörigen selbst
- 	☒ Art. 6 Absatz 1 lit, f) DSGVO (Einwilligung der Eltern für ihre Kinder)	☒ Papierform
- 
-Betreuende
-☒ identifzierende Daten
- 	☒  sonstige: vom Betreuer selbst
- 	☒ Art. 6 Absatz 1 lit, f) DSGVO (Einwilligung der rechtl. Betreuer für ihre Klinenten)	☒ Papierform
+|**Angehörige**||||
+|identifizierende Daten	|vom Angehörigen selbst| [Art. 6 Absatz 1 lit, f) DSGVO](https://dsgvo-gesetz.de/art-6-dsgvo/) (Einwilligung der Eltern für ihre Kinder)	| Papierform|
+ |**Betreuende**||||
+| identifzierende Daten| vom Betreuer selbst| [Art. 6 Absatz 1 lit, f) DSGVO](https://dsgvo-gesetz.de/art-6-dsgvo/) (Einwilligung der rechtl. Betreuer für ihre Klienten)|Papierform|
  
 
 
