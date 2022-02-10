@@ -25,54 +25,39 @@ Die Hochschule Mannheim nimmt als Prüfzentrum an der Studie teil und ist ebenfa
  
 ** Organisatorische Struktur
  
-||Ja|Nein|
+| *Ethik* |Ja|Nein|
 |Ist eine Antragsnummer bei der Ethikkommission vorhanden?|☒|☐|
 |Antragsnummer: |abcde||
- 
-|*Funktion der Hochschule Mannheim*|	Ja	|Nein|
+#+BEGIN_QUOTE
+
+#+END_QUOTE
+
+| *Funktion der Hochschule Mannheim* |	Ja	|Nein|
 |Sponsor=Hauptverantwortlich für die gesamte Datenverarbeitung (Aufbewahrung aller Daten)|	☒	|☐|
 |Prüfzentrum = Verantwortlichkeit nur für die Erhebung und Weiterleitung der Daten sowie die Wahrung der Betroffenenrechte|	☒	|☐|
 
+*** Studienform
 
 
+- ☐    Retrospektives Forschungsprojekt, in dem Daten von Patient*innen aus der eigenen Behandlung verarbeitet werden
+- ☒    Retrospektives Forschungsprojekt, in dem Daten von Patient*innen von extern genutzt werden
+- ☐    Prospektive Untersuchung und Beobachtung von Proband*innen
+- ☐        	Intervention durch Medikamentengabe oder Behandlung nach dem Arzneimittelgesetz oder dem Medizinproduktegesetz
+- ☐        	Umfrage durch persönliche Befragung
+- ☐        	Umfrage durch Einsatz eigener technischer Systeme
+- ☐        	Umfrage durch Einsatz externer Systeme wie z. B. private Endgeräte oder Software
+- ☒        	Erheben und Aufbewahren von personenbezogenen Daten in einem Forschungsregister oder auf einer Forschungsplattform zu Zwecken einer konkreten Studie
+- ☐        	Erheben und Aufbewahren von personenbezogenen Daten in einem Forschungsregister oder auf einer Forschungsplattform zu Zwecken zukünftiger Forschung
+- ☐        	Erheben und Aufbewahren von personenbezogenen Biomaterialproben in einer Bio-Bank o-der an einer anderen Stelle zu Zwecken einer  konkreten Studie
+- ☐        	Erheben und Aufbewahren von personenbezogenen Biomaterialproben in einer Bio-Bank oder an einer anderen Stelle zu Zwecken zu Zwecken zukünftiger Forschung (Angeben auf welchem Gebiet
+- ☐        	besondere Versorgung von Versicherten im Rahmen einer Behandlung handelt, zu der die Krankenkassen Verträge mit Leistungserbringern schließen und die Teilnehmer freiwillig einwilligen (§140a SGB V) 
 
-
-
-Funktion der Hochschule Mannheim
-Ja
-Nein
-Sponsor=Hauptverantwortlich für die gesamte Datenverarbeitung (Aufbewahrung aller Daten)
-?
-?
-Prüfzentrum = Verantwortlichkeit nur für die Erhebung und Weiterleitung der Daten sowie die Wahrung der Betroffenenrechte
-?
-?
-3.1 Studienform (Mehrfachnennungen sind möglich)
-?     	Retrospektives Forschungsprojekt, in dem Daten von Patient*innen aus der eigenen Behandlung verarbeitet werden
-?        	Retrospektives Forschungsprojekt, in dem Daten von Patient*innen von extern genutzt wer-den
-?        	Prospektive Untersuchung und Beobachtung von Proband*innen
-?        	Intervention durch Medikamentengabe oder Behandlung nach dem Arzneimittelgesetz oder dem Medizinproduktegesetz
-?        	Umfrage durch persönliche Befragung
-?        	Umfrage durch Einsatz eigener technischer Systeme
-?        	Umfrage durch Einsatz externer Systeme wie z. B. private Endgeräte oder Software
-?        	Erheben und Aufbewahren von personenbezogenen Daten in einem Forschungsregister oder auf einer Forschungsplattform zu Zwecken einer konkreten Studie
-?        	Erheben und Aufbewahren von personenbezogenen Daten in einem Forschungsregister oder auf einer Forschungsplattform zu Zwecken zukünftiger Forschung
-?        	Erheben und Aufbewahren von personenbezogenen Biomaterialproben in einer Bio-Bank o-der an einer anderen Stelle zu Zwecken einer konkreten Studie
-?        	Erheben und Aufbewahren von personenbezogenen Biomaterialproben in einer Bio-Bank oder an einer anderen Stelle zu Zwecken zu Zwecken zukünftiger Forschung (Angeben auf welchem Gebiet
-?        	besondere Versorgung von Versicherten im Rahmen einer Behandlung handelt, zu der die Krankenkassen Verträge mit Leistungserbringern schließen und die Teilnehmer freiwillig einwilligen (§140a SGB V) 
-3.2 Verantwortliche
+*** Verantwortliche
  
-Anrede:
-Herr
-
-Name:
-Fünfgeld
-
-Vorname:
-Maximilian
-
-Klinik/Institut:
-Hochschule Mannheim
+|Anrede:|Herr|
+|Name:|Fünfgeld|
+|Vorname:|Maximilian|
+|Klinik/Institut:|Hochschule Mannheim|
 
  
  
