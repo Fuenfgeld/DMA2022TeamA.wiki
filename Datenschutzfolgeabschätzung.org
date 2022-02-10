@@ -1,61 +1,17 @@
-Datenschutzfolgenabschätzung
-Klinische Forschung
+* Datenschutzfolgenabschätzung für klinische Forschung
  
- 
-Name der Studie:
- 
-CovPac- Covid-19 Impact on our healthcare
-Verantwortliche/r:
- 
-Maximilian Fünfgeld
-Hochschule Mannheim
- 
- 
+Die vollständige Datenschutzfolgeabschätzung ist im Wordformat [[https://github.com/Fuenfgeld/DMA2022TeamA/commit/e310df6c1bee7484b56258d2a25dee014c0a7209][hier]] zu finden.
 
- 
+|Name der Studie:|CovPac- Covid-19 Impact on our healthcare|
+|Verantwortliche/r:|Maximilian Fünfgeld Hochschule Mannheim|
+  
 
+** Einführung
+Im Kontext eines gesundheitlichen Fortschritts kommt der medizinischen und klinischen Forschung eine große Bedeutung zu. Aus diesem Grund sind sowohl die Rechte und Freiheiten der betroffenen Personen als auch die Verarbeitung ihrer personenbezogenen Daten in besonderem Maße zu schützen, insbesondere wenn es sich bei der Datenverarbeitung um Daten einer besonderen Kategorie personenbezogener Daten im Sinne von Art. 9 Absatz 1 DSGVO- handelt.
 
-
-
-
-
-
-
-
-
-
-
-
-
-Inhaltsverzeichnis
-                                                                                                                                           	Seite
-1.     	Einführung.........................................................................................................................3
-2.     	Titel und Beschreibung des Forschungsvorhabens................................................................ 3
-3.     	Organisatorische Struktur.................................................................................................. 3
-3.1 Studienform (Mehrfachnennungen sind möglich)......................................................................... 4
-3.2 Verantwortliche....................................................................................................................... 4
-4.     	Darstellung der Kategorien von Betroffenen in Bezug auf die Verarbeitung der jeweiligen personenbezogenen Daten............................................................................................................ 5
-5.     	Einholung der Einwilligung:................................................................................................ 6
-6.     	Empfänger der Kategorien personenbezogener Daten...........................................................7
-6.1 Ergänzung bei Verarbeitung über medizintechnische Geräte........................................................7
-7.     	Ort und Dauer der Aufbewahrung der Kategorien von Daten und Biomaterialproben vor Löschung, Vernichtung bzw. Anonymisierung nach Rechtsgrundlage und Verantwortlichkeit................7
-8.     	Verwendete Betriebsmittel................................................................................................ 9
-9.     	Übersicht über die Verträge zur Datenverarbeitung gemäß Art. 26 DSGVO oder Art. 28 DSGVO........................................................................................................................................9
-9.1 Auftragsverarbeitung nach Art. 28 DSGVO.................................................................................9
-9.2 Gemeinsam Verantwortliche nach Art. 26 DSGVO......................................................................9
-10.  	Darstellung Rechte und Rollenkonzept............................................................................... 9
-11.  	Rechte der betroffenen Personen.......................................................................................10
-12.  	Schwellwertanalyse..........................................................................................................10
-13.  	Empfehlungen..................................................................................................................10
-14.  	Stellungnahme der behördlichen Datenschutzbeauftragten.................................................. 11
-15.  	Anlagenverzeichnis und mitgeltende Dokumente.................................................................12
- 
-
-
- 1.    Einführung
- Im Kontext eines gesundheitlichen Fortschritts kommt der medizinischen und klinischen Forschung eine große Bedeutung zu. Aus diesem Grund sind sowohl die Rechte und Freiheiten der betroffenen Personen als auch die Verarbeitung ihrer personenbezogenen Daten in besonderem Maße zu schützen, insbesondere wenn es sich bei der Datenverarbeitung um Daten einer besonderen Kategorie personenbezogener Daten im Sinne von Art. 9 Absatz 1 DSGVO- handelt.
 Das vorliegende Datenschutzkonzept beschreibt, wie Daten verarbeitet werden, auf welcher Rechtsgrundlage die Verarbeitung erfolgt und welche Maßnahmen (technisch und organisatorisch) zum Schutz solch sensibler personenbezogener Gesundheitsdaten getroffen werden 
-2.    Titel und Beschreibung des Forschungsvorhabens
+
+** Titel und Beschreibung des Forschungsvorhabens
 Titel des Forschungsvorhabens
 CovPac- Covid-19 Impact on our healthcare
 Beschreibung des Forschungsvorhabens:
