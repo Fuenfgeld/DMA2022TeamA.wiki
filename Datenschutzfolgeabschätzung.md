@@ -111,13 +111,9 @@ Beschreibung des Zeitpunktes: Vor Übertragung der Forschungsdaten in die Forsch
 |Patient*innen und Proband*innen|||| 	 
 |Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung| -wissenschaftliche Journale (Publikation durch den Sponsor). Anonym, aggregiert.          -Sponsor: Hochschule Mannheim|informierte Einwilligung            Vertrag nach Art. 26 DSGVO	|-elektronisch verschlüsselt (eCRF)   -Pseudonym   -anonym/aggregiert bei Veröffentlichung |
 
+*** 
 
-
-
- 
-
- 
-7.    Ort und Dauer der Aufbewahrung der Kategorien von Daten und Biomaterialproben vor Löschung, Vernichtung bzw. Anonymisierung nach Rechtsgrundlage und Verantwortlichkeit
+##   Ort und Dauer der Aufbewahrung der Kategorien von Daten und Biomaterialproben vor Löschung, Vernichtung bzw. Anonymisierung nach Rechtsgrundlage und Verantwortlichkeit
 Kategorien von Daten
 Ort der Aufbewahrung bis zur Beendigung der Studie
 Ort der Aufbewahrung nach Beendigung der Studie Aufbewahrungsfrist
@@ -220,79 +216,31 @@ Vereinbarung über eine gemeinsame Datenverarbeitung §26 DSGVO
 ?
 ?
   
-10.  Darstellung Rechte und Rollenkonzept
+***  Darstellung Rechte und Rollenkonzept
 Der eCRF wird bei Studieninitiierung durch die Studienleitung zugewiesen und durch den Sponsor werden die entsprechenden Zugänge bereit gestellt.
 Zu den Studienunterlagen und Dokumente vergibt die Studienleitung entsprechende Berechtigungen oder Schlüsselfreigaben.
 
-11. Rechte der betroffenen Personen 
+***
+
+### Rechte der betroffenen Personen 
 Die Betroffenen werden durch die informierte Einwilligung zur Studienteilnahme informiert, welche Betroffenenrechte in dem Projekt bestehen.
 Erster Ansprechpartner für die betroffenen Personen im Rahmen ihrer Betroffenenrechte ist der Studienleiter.
 Der betroffenen Person werden die Kontaktdaten der Ansprechpartner durch die informierte Einwilligung und im Aufklärungsgespräch mitgeteilt.
  
 Folgende Betroffenenrechte sind Teil der Patienteninformation und Einwilligung:
--	Transparenz
--	Auskunftsrecht
--	 Löschung und Recht auf Vergessen werden
--	 Einschränkung der Verarbeitung
--	Datenübertragbarkeit
--	Widerspruch der Verarbeitung und Widerruf der Einwilligungserklärung
+* Transparenz
+* Auskunftsrecht
+* Löschung und Recht auf Vergessen werden
+* Einschränkung der Verarbeitung
+* Datenübertragbarkeit
+* Widerspruch der Verarbeitung und Widerruf der Einwilligungserklärung
  
-12. Schwellwertanalyse
-Es wird eine DSFA durchgeführt.
- 
-13. Empfehlungen
-Die Dokumente Patienteninformation und Einwilligung sollten getrennt als 2 Dokumente vorhanden sein.
- 
-Empfehlung
- 
-Die Verarbeitungstätigkeit kann erfolgen. Es bestehen keine hohen Risiken.
-?
-Es bestehen hohe Risiken, die Aufsichtsbehörde ist zu konsultieren.
-?
-Die Verarbeitungstätigkeit kann erfolgen. Es bestehen hohe Risiken, die übernommen werden.
-?
-Die Verarbeitungstätigkeit kann vorläufig bis zum _ _._ _._ _ _ _  erfolgen. Das Risiko wird befristet übernommen, unter der Maßgabe, dass die Maßnahmen zur Reduzierung des Risikos plangemäß umgesetzt werden.
-?
-Die Verarbeitungstätigkeit kann nicht erfolgen. Es bestehen hohe Risiken, das Risiko wird nicht übernommen.
-?
- 
+***
 
+## Schwellwertanalyse
+Es wird eine Schwellwertanalyse durchgeführt.
+*
 
-14. Stellungnahme der behördlichen Datenschutzbeauftragten
-Allgemein:
- Im Einzelnen:
-Betroffenenrechte
-Rechtsgrundlage Einwilligung
- Risikoanalyse:
-Allgemein:
-Risikoanalyse Datenschutz
-Einstufung des Nettorisikos
-IT Risikoanalyse
  
-Beschluss
- 
-Die Verarbeitungstätigkeit kann erfolgen. Es bestehen keine hohen Risiken.
-?
-Es bestehen hohe Risiken, die Aufsichtsbehörde ist zu konsultieren.
-?
-Die Verarbeitungstätigkeit kann erfolgen. Es bestehen hohe Risiken, die übernommen werden.
-?
-Die Verarbeitungstätigkeit kann vorläufig bis zum _ _._ _._ _ _ _  erfolgen. Das Risiko wird befristet übernommen, unter der Maßgabe, dass die Maßnahmen zur Reduzierung des Risikos plangemäß umgesetzt werden.
-?
-Die Verarbeitungstätigkeit kann nicht erfolgen. Es bestehen hohe Risiken, das Risiko wird nicht übernommen.
-?
- 
-15. Anlagenverzeichnis und mitgeltende Dokumente
-Nr.
-Titel
-Ablage
-1
-Datenmanagmentplan
-Github
-2
-Datenflussdiagramm
-Github
-
-
 
 
