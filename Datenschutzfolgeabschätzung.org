@@ -14,22 +14,29 @@ Das vorliegende Datenschutzkonzept beschreibt, wie Daten verarbeitet werden, auf
 ** Titel und Beschreibung des Forschungsvorhabens
 |Titel des Forschungsvorhabens| CovPac- Covid-19 Impact on our healthcare|
 
-Beschreibung des Forschungsvorhabens:
 
 Die Studie untersucht, welche gesundheitsökonomischen Folgen die COVID-19 Pandemie hat. Dazu wird der Einfluss der Pandemie auf die Anzahl elektiv durchgeführter Eingriffe und die Liegedauer von Patienten mit anderen Diagnosen außer COVID-19 untersucht.
- Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist.
-Es ca. xx Covid-positive Patienten an der Klinik XY in Behandlung.Es wird statistisch davon ausgegangen, dass circa xx in diese Studie eingeschlossen werden.
+
+Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist.
+
+Es ca. 5000 Covid-positive Patienten an der Klinik XY in Behandlung. Es wird statistisch davon ausgegangen, dass circa 2500 in diese Studie eingeschlossen werden. Als Kontrollgruppe sollen Daten von Patienten dienen, die  im gleichen Zeitraum in der Klinik XY behandelt wurden, bei denen kein Covid-Nachweis erfolgte.
+
 Die Hochschule Mannheim nimmt als Prüfzentrum an der Studie teil und ist ebenfalls der Sponsor. Es handelt sich um eine retrospektive Studie aus bestehenden Daten die nach DSGVO behandelt werden. Die Daten werden pseudonymisiert verwendet. Im Prüfzentrum werden die Studiendokumente nach 10 Jahren nach Studienende oder Abbruch vernichtet.
  
- 3.    Organisatorische Struktur
+** Organisatorische Struktur
  
-Ja
-Nein
-Ist eine Antragsnummer bei der Ethikkommission vorhanden?
-?
-?
-Antragsnummer:
-abcde
+||Ja|Nein|
+|Ist eine Antragsnummer bei der Ethikkommission vorhanden?|☒|☐|
+|Antragsnummer: |abcde||
+ 
+|*Funktion der Hochschule Mannheim*|	Ja	|Nein|
+|Sponsor=Hauptverantwortlich für die gesamte Datenverarbeitung (Aufbewahrung aller Daten)|	☒	|☐|
+|Prüfzentrum = Verantwortlichkeit nur für die Erhebung und Weiterleitung der Daten sowie die Wahrung der Betroffenenrechte|	☒	|☐|
+
+
+
+
+
 
 Funktion der Hochschule Mannheim
 Ja
