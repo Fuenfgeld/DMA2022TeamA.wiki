@@ -185,11 +185,15 @@ Folgende Betroffenenrechte sind Teil der Patienteninformation und Einwilligung:
 * Datenübertragbarkeit
 * Widerspruch der Verarbeitung und Widerruf der Einwilligungserklärung
  
+**Risiken:**
+Nach Abschluss der Moduls Biomedizinische Informatik und Data Science erfolgt kein Update und keine weitere Überprüfung der dokumentierten Daten. Für mögliche Kontamination mit Malware oder Schadsoftware kann daher keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
+
+
 ***
 
 ## Schwellwertanalyse
-Es wird eine Schwellwertanalyse durchgeführt.
 
- 
+Grad des Risikos laut Risikoanalyse: geringes Risiko
+Ein geringes Risiko bedeutet, dass weder die mögliche Schwere des Schadens für den Betroffenen noch die Eintrittswahrscheinlichkeit hoch sind und in Kombination weder mittel noch hoch. Bei einem geringen Risiko ergeben sich in der [DSGVO](https://dsgvo-gesetz.de) für den Verantwortlichen gewisse Ausnahmen verschiedener Verpflichtungen, so dass manche Maßnahmen nicht durchgeführt werden müssen:
 
 
