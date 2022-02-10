@@ -131,9 +131,15 @@ Beschreibung des Zeitpunktes: Vor Übertragung der Forschungsdaten in die Forsch
 ***
 
 ## Verwendete Betriebsmittel
-|Bezeichnung Betriebsmittel, Anbieter und Funktion|Verarbeitete Datenkategorien|
-Zugriffe auf Daten zu Wartung und Administrationszwecken|Rechtsgrundlagen|
+|Bezeichnung Betriebsmittel, Anbieter und Funktion|Verarbeitete Datenkategorien|Zugriffe auf Daten zu Wartung und Administrationszwecken|Rechtsgrundlagen|
+|---|---|---|---|
 |eCRF (elektronische Datenbank)|Gesundheitsdaten pseudonym|externer Anbieter, Daten liegen auf externen Servern Servern|Vertrag mit gemeinsamen Verantwortlichen nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|Google Colabbook|Gesundheitsdaten pseudonym|externer Anbieter, Daten liegen auf externen Servern Servern|Vertrag mit gemeinsamen Verantwortlichen nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|Github|	Gesundheitsdaten pseudonym|externer Anbieter, Daten liegen auf externen Servern Servern|Vertrag mit gemeinsamen Verantwortlichen nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+|Google Drive|Gesundheitsdaten pseudonym|externer Anbieter, Daten liegen auf externen Servern Servern|Vertrag mit gemeinsamen Verantwortlichen nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)|
+
+
+
   
 ## Übersicht über die Verträge zur Datenverarbeitung gemäß [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/) oder [Art. 28. DSGVO](https://dsgvo-gesetz.de/art-28-dsgvo/)
 ### Auftragsverarbeitung nach [Art. 28. DSGVO](https://dsgvo-gesetz.de/art-28-dsgvo/)
@@ -143,7 +149,7 @@ Zugriffe auf Daten zu Wartung und Administrationszwecken|Rechtsgrundlagen|
 ||Ja|Nein|
 |Sind Auftragsverarbeiter vorhanden?|☐|☒
 
-### Gemeinsam Verantwortliche nach Art. 26 DSGVO
+### Gemeinsam Verantwortliche nach [Art. 26. DSGVO](https://dsgvo-gesetz.de/art-26-dsgvo/)
 
 ||||
 |---|---|---|
