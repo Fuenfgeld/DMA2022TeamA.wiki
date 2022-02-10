@@ -7,14 +7,15 @@ Die vollständige Datenschutzfolgeabschätzung ist im Wordformat [[https://githu
   
 
 ** Einführung
-Im Kontext eines gesundheitlichen Fortschritts kommt der medizinischen und klinischen Forschung eine große Bedeutung zu. Aus diesem Grund sind sowohl die Rechte und Freiheiten der betroffenen Personen als auch die Verarbeitung ihrer personenbezogenen Daten in besonderem Maße zu schützen, insbesondere wenn es sich bei der Datenverarbeitung um Daten einer besonderen Kategorie personenbezogener Daten im Sinne von Art. 9 Absatz 1 DSGVO- handelt.
+Im Kontext eines gesundheitlichen Fortschritts kommt der medizinischen und klinischen Forschung eine große Bedeutung zu. Aus diesem Grund sind sowohl die Rechte und Freiheiten der betroffenen Personen als auch die Verarbeitung ihrer personenbezogenen Daten in besonderem Maße zu schützen, insbesondere wenn es sich bei der Datenverarbeitung um Daten einer besonderen Kategorie personenbezogener Daten im Sinne von [[https://dsgvo-gesetz.de/art-9-dsgvo/][Art. 9 Absatz 1 DSGVO]] handelt.
 
 Das vorliegende Datenschutzkonzept beschreibt, wie Daten verarbeitet werden, auf welcher Rechtsgrundlage die Verarbeitung erfolgt und welche Maßnahmen (technisch und organisatorisch) zum Schutz solch sensibler personenbezogener Gesundheitsdaten getroffen werden 
 
 ** Titel und Beschreibung des Forschungsvorhabens
-Titel des Forschungsvorhabens
-CovPac- Covid-19 Impact on our healthcare
+|Titel des Forschungsvorhabens| CovPac- Covid-19 Impact on our healthcare|
+
 Beschreibung des Forschungsvorhabens:
+
 Die Studie untersucht, welche gesundheitsökonomischen Folgen die COVID-19 Pandemie hat. Dazu wird der Einfluss der Pandemie auf die Anzahl elektiv durchgeführter Eingriffe und die Liegedauer von Patienten mit anderen Diagnosen außer COVID-19 untersucht.
  Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist.
 Es ca. xx Covid-positive Patienten an der Klinik XY in Behandlung.Es wird statistisch davon ausgegangen, dass circa xx in diese Studie eingeschlossen werden.
