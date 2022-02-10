@@ -59,21 +59,43 @@ Die Hochschule Mannheim nimmt als Prüfzentrum an der Studie teil und ist ebenfa
 |Vorname:|Maximilian|
 |Klinik/Institut:|Hochschule Mannheim|
 
+#+BEGIN_QUOTE
+
+#+END_QUOTE
+
+|Nennen Sie den geplanten Starttermin der klinischen Studie (TT.MM.YYYY):	|03.01.2022	
+|Nennen Sie die geplante Dauer /aktive Durchführung der Datenverarbeitung ohne die anschließende Aufbewahrungsfrist nach Beendigung der Datenauswertung (in Monaten): |Ca. 2 Monate|
+|Geplante Anzahl an Studienteilnehmenden |Ca. 3500	|
+
  
+** Darstellung der Kategorien von Betroffenen in Bezug auf die Verarbeitung der jeweiligen personenbezogenen Daten
+
+
+ *Patient*innen und Proband*innen*
+Darunter ☐ Minderjährige  ☒ Personen mit eingeschränkter Fähigkeit zur Willensbildung
+
+| *Kategorien von Daten* |Quelle|Rechtsgrundlage|Übertragungsweg/Ablage|
+| identifzierende Daten (Name, Vorname, Geburtsdatum, Anschrift, Kontaktdaten, Name)|vom Patient*in selbst (Untersuchung, Befragung)|informierte Einwilligung (prospektiv)|Papierform, unverschlüsselt, Re-Identifzierungsliste |
+|Pseudonym|per Software, eCRF|| elektronisch externer Datenträger/Datenbank|
+|Re-Identifizierungsliste |händische Generierung|| Papierform|
+|Daten zur Gesundheit, Ethnie, Sexualität, Weltanschauung|Patient*in, Patient*innenakte, vom Patient*in selbst (Untersuchung, Befragung), Labor (Studienlabore)|informierte Einwilligung|Papierform, Ablage pseudonymisiert|
+|☐ Biomaterialproben ☐ Gewebe ☒ Blut ☐ Ausscheidungen	|vom Patient*in selbst|  informierte Einwilligung|
+|genetische Daten|vom Patient*in selbst|informierte Einwilligung||
+ 	 
+Angehörige
+☒ identifizierende Daten	☒ vom Angehörigen selbst
+ 	☒ Art. 6 Absatz 1 lit, f) DSGVO (Einwilligung der Eltern für ihre Kinder)	☒ Papierform
  
-Unbekannt
-Nennen Sie den geplanten Starttermin[1] der klinischen Studie (TT.MM.YYYY):
-03.01.2022
-?
-Nennen Sie die geplante Dauer /aktive Durchführung der Datenverarbeitung[2] ohne die anschließende Aufbewahrungsfrist nach Beendigung der Datenauswertung
-(in Monaten):
-Ca. 2 Monate
-?
-Geplante Anzahl an Studienteilnehmenden
-Ca. XX
-?
+Betreuende
+☒ identifzierende Daten
+ 	☒  sonstige: vom Betreuer selbst
+ 	☒ Art. 6 Absatz 1 lit, f) DSGVO (Einwilligung der rechtl. Betreuer für ihre Klinenten)	☒ Papierform
  
- 4.    Darstellung der Kategorien von Betroffenen in Bezug auf die Verarbeitung der jeweiligen personenbezogenen Daten
+
+
+
+
+
 Kategorien von Daten
 Quelle
 Rechtsgrundlage[3]
