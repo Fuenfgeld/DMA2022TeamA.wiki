@@ -12,4 +12,4 @@ Es soll im Folgenden u.a. untersucht werden, welche gesundheitsökonomischen Fol
 
 Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Veränderungen, ggf. nicht mehr mit Hilfe der bekannten Testverfahren (Schnelltest/PCR) nachweisen. Um in diesem Fall dennoch eine mögliche Infektion festzustellen, soll weiterhin untersucht werden, inwiefern anhand der Laborparameter von erkrankten Patienten eine Vorhersage des Infektionsstatus (infiziert/ nicht infiziert) möglich ist.
 
-![](https://github.com/Fuenfgeld/DMA2022TeamA/blob/main/Logo.png)
+![](https://github.com/Fuenfgeld/DMA2022TeamA/blob/main/figures/Logo.png)
