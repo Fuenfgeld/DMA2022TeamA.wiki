@@ -7,7 +7,9 @@ In der Literatur wird unter anderem ein Rückgang an Notfalleingriffen in der Al
 
 ## Vorhersage des Covid-Infektionsstatus anhand von Labor-/Vitalparameter
 Der Covid-Infektionsstatus konnte im Rahmen dieser Studie in ca. 98% der Fälle korrekt vorhergesagt werden. 
+
 Bei der Datenanalyse stellten sich die synthetisch generierten Laborwerte jedoch teils als unrealistisch dar. Beispielsweise zeigte sich für alle Covid-positiven Patienten der exakt gleiche Wert der Gesamtproteinkonzentration. Weiterhin zeigten sich bei den Covid-positiven Patienten durchschnittlich niedrigere Werte für die Alanin-Aminotransferase (ALAT, ALT) als in der Kontrollgruppe, wovon in der Realität nicht auszugehen ist. Im Gegenteil sind hier tendenziell höhere Werte zu erwarten [5].
+
 Die gute Performance des Classifiers lässt sich durch die deutlichen Unterschiede der verwendeten Parameter GFR, Atemfrequenz, Herzfrequenz und ALT zwischen den Studiengruppen erklären. Dies ermöglichte eine korrekte Vorhersage auch wenn beispielsweise nur Werte für die Atemfrequenz und Herzfrequenz vorlagen, welche in der Covid-Gruppe deutlich erhöht waren. Da zahlreiche Erkrankungen und Notfallsituation oder auch Schmerzzustände mit einer Erhöhung dieser beiden Parameter einhergehen, ist in der Realität hier jedoch von keiner starken Performance des Classifiers auszugehen. 
 
 
