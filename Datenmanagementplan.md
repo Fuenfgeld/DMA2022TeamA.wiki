@@ -84,7 +84,7 @@ Eine umfassende Datenbereinigung ist nicht notwendig, das es sich um synthetisch
 
 ***
 
-## Datenspeicherung und Datenzugriff
+## 3.2 Datenspeicherung und Datenzugriff
 
 ### Datenorganisation, -verarbeitung und -erhaltung
 
@@ -103,11 +103,34 @@ Ein Speichern von personenbezogenen Daten auf privaten Endgeräten und/oder übe
 
 ***
 
-## Datendokumentation und Metadaten erstellen
+## 3.3 Datendokumentation und Metadaten erstellen
+
+
+**Auflistung aller relevanten [Rohdatensätze](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Methoden#entity-relationship-modell)**
+* patients
+* conditions
+* encounters
+* observations
+* procedures
+
+**Auflistung relevanter Programme**
+* Google Colabbook
+* Google Drive
+* GitHUb
+
+**Auflistung relevanter Methoden**
+
+**Auflistung relevanter log-files**
+* GitHub Metadaten (Issues, Versionsverlauf)
+* Ausgaben von ausgeführten Zellen im Google Colabbook
+
+
+
+
 
 ***
 
-## Data Sharing
+## 3.4 Data Sharing
 
 ### Publikation, Verfügbarmachung der Daten
 
