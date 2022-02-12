@@ -117,8 +117,3 @@ Um zukünftig in einem ähnlichen Fall auch Classifier zu verwenden, die nicht m
 [3]
 Chen, T. & Guestrin, C., 2016. XGBoost: A Scalable Tree Boosting System. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. KDD &#x27;16. New York, NY, USA: ACM, pp. 785–794. Available at: http://doi.acm.org/10.1145/2939672.2939785.
 
-
-# Git-Repository
-Das Git-Repository kann unter [https://github.com/Fuenfgeld/DMA2022TeamA](COVPAC) eingesehen werden.
-
-
