@@ -20,7 +20,7 @@
 ## Projektbeschreibung mit Datensatzbeschreibung
 
 Das COVPAC-Projekt ist eine Kursarbeit im Rahmen des Masterstudiengangs "Biomedizinische Informatik und Data Science" im Modul 'Datenmenagement und Archivierung' der Hochschule Mannheim. Das hier vorgestellte Projekt arbeitet mit synthetischen Patientendaten.
-Die Studie untersucht,  welche gesundheitsökonomischen Folgen die COVID-19 Pandemie hat. Dazu wird der Einfluss der Pandemie auf die Anzahl elektiv durchgeführter Eingriffe und die Liegedauer von Patienten mit anderen Diagnosen außer COVID-19 untersucht.
+Die Studie untersucht,  welche gesundheitsökonomischen Folgen die COVID-19 Pandemie hat. Dazu wird der Einfluss der Pandemie auf die Anzahl elektiv durchgeführter Eingriffe und die Liegedauer von Patienten mit anderen Diagnosen außer COVID-19 untersucht. Ferner soll eine vorhersage einer COVID-19 Infektion anhand von Labor- und Messparametern ermöglicht werden.
 
 In der Klinik XY sind jährlich ca. 8000 Patienten. Es wird statistisch davon ausgegangen, dass circa 3500 in diese Studie eingeschlossen werden
 
