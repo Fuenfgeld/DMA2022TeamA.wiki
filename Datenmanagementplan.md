@@ -80,7 +80,7 @@ Die Daten wurden im Krankenhaus XY erhoben. Es handelt sich um synthetische Date
 * Pseudonymisierungsschlüssel (PatientID): passwortgeschützte Excel-Datei
 
 ### Maßnahmen zur Datenbereinigung und Qualitätssicherung
-Eine umfassende Datenbereinigung ist nicht notwendig, das es sich um synthetische Daten handelt. Es erfolgt eine Eliminierung von doppelten Datensätzen. 
+Eine umfassende Datenbereinigung ist nicht notwendig, das es sich um synthetische Daten handelt. Es erfolgt eine Eliminierung von doppelten Datensätzen, das Ersetzen von Nullwerten sowie eine Anpassung der Attributtypen.
 
 ***
 
