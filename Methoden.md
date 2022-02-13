@@ -40,7 +40,7 @@ Zur Implementierung hierzu siehe https://github.com/Fuenfgeld/DMA2022TeamA/blob/
 
 
 # Entity-Relationship-Modell
-![image](https://github.com/Fuenfgeld/DMA2022TeamA/blob/main/figures/ER%20modell.png)
+![image](https://user-images.githubusercontent.com/97403300/153749371-a46a76db-5fb7-4b48-95b5-514a86391768.jpg)
 
 Zentrumtabelle
 Spaltenname    | Datentyp | Beschreibung | Quelldatenbank
