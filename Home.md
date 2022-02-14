@@ -14,6 +14,7 @@ Zukünftige Varianten des Sars-CoV 2 Virus lassen sich, bei entsprechenden Verä
 
 
 [1] Diaz A, Sarac BA, Schoenbrunner AR, Janis JE, Pawlik TM. Elective surgery in the time of COVID-19. Am J Surg. 2020;219(6):900-902. doi:10.1016/j.amjsurg.2020.04.014
+
 [2] De Rosa S, Spaccarotella C, Basso C, et al. Reduction of hospitalizations for myocardial infarction in Italy in the COVID-19 era [published correction appears in Eur Heart J. 2021 Feb 11;42(6):683] [published correction appears in Eur Heart J. 2021 Jan 21;42(4):322]. Eur Heart J. 2020;41(22):2083-2088. doi:10.1093/eurheartj/ehaa409
 
 ![](https://github.com/Fuenfgeld/DMA2022TeamA/blob/main/figures/Logo.png)
