@@ -88,6 +88,12 @@ Eine umfassende Datenbereinigung ist nicht notwendig, das es sich um synthetisch
 
 ### Datenorganisation, -verarbeitung und -erhaltung
 
+Der synthetische Datensatz liegt im CSV-Format vor und ist in Google-Drive abgelegt (Zugriff durch Subinvestigator). Mittels einer ETL-Strecke in Python erfolgt die Umwandlung in ein Datawarehouse (DWH), welches ebenfalls im Google Drive Ordner abgelehnt hat.
+
+Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig identifiziebar und versioniert.
+
+Die Datenerhaltung wird durch den Studienleiter in Zusammenarbeit mit den Subinvestigatoren sichergestellt. Es erfolgt einmal wöchentlich ein Backup am Freitag um 23 Uhr.
+
 ### Zugriffssicherheit
 
 Die Zugangskontrolle soll sicherstellen, dass einzig die dazu berechtigten Personen Zugang zu den Datenverarbeitungssystemen erhalten. Mit Hilfe der Zugriffskontrolle muss gewährleistet werden, dass die zur Benutzung eines Datenverarbeitungssystems berechtigten Personen einzig auf die ihrer Zugriffsberechtigung unterliegenden Daten zugreifen können, und dass personenbezogene Daten bei der Verarbeitung, Nutzung und nach der Speicherung nicht unbefugt gelesen, kopiert, verändert oder entfernt werden können.
@@ -105,6 +111,7 @@ Ein Speichern von personenbezogenen Daten auf privaten Endgeräten und/oder übe
 
 ## 3.3 Datendokumentation und Metadaten erstellen
 
+Die Datendokumentation und Metadatenerfassung für den Datawarehouse-Datensatz erfolgt im GitHub-Repository. Eine zusätzliche Speicherung erfolgt im Google-Driveordner. Die angefertigten Auswertungen, Berechnungen, Grafiken und Plots sind ebenfalls im [Wiki](https://github.com/Fuenfgeld/DMA2022TeamA/wiki) des Github-Repositorys einsehbar.
 
 **Auflistung aller relevanten [Rohdatensätze](https://github.com/Fuenfgeld/DMA2022TeamA/wiki/Methoden#entity-relationship-modell)**
 * patients
@@ -117,8 +124,6 @@ Ein Speichern von personenbezogenen Daten auf privaten Endgeräten und/oder übe
 * Google Colabbook
 * Google Drive
 * GitHUb
-
-**Auflistung relevanter Methoden**
 
 **Auflistung relevanter log-files**
 * GitHub Metadaten (Issues, Versionsverlauf)
